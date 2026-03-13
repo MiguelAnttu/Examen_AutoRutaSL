@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AutoRutas S.L.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<div class="formulario">
+			<form action="" method="post">
+				<fieldset>
+					<legend>Datos del coche</legend>
+					<label> Matricula: <input type="text" name="matricula"
+						id="matricula"></label> <br> <label> Modelo: <input
+						type="text" name="modelo" id="modelo"></label> <br> <label>
+						Precio: <input type="number" name="precio" id="precio">
+					</label> <br> <label> Fecha última ITV: <input type="date"
+						name="matricula" id="itv"></label> <br>
+					<button type="button" onclick="guardarNuevoCoche()">+
+						Añadir a la flota</button>
+				</fieldset>
+			</form>
+		</div>
+		<div class="tabla">
+			<table id="tabla" border="2">
+				<caption>Coches Registrados</caption>
+				<thead>
+					<tr>
+						<th>Matricula</th>
+						<th>Modelo</th>
+						<th>Precio</th>
+						<th>ITV</th>
+						<th>Accinones</th>
+					</tr>
+				</thead>
+				<tbody id="cuerpoTabla">
+				</tbody>
+			</table>
+			<p>Filtrar:</p>
+			<button onclick="mostrarTodos()">Todos los coches</button>
+			<button type="button" onclick="mostrarPremium()">Coches
+				premium (>50$)</button>
+		</div>
+		<div class="total">
+
+			<p id="ingresoMaximo">Ingreso Máximo Diario:</p>
+
+		</div>
+
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
